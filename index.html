@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BELOW ZERO: a co-op horror game</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free co-op horror for up to five players on Windows. Take the lift down to Station 09, carry out what is worth money, and do not let the Worker hear you.">
+<meta property="og:title" content="BELOW ZERO"><meta property="og:type" content="website"><meta property="og:image" content="https://migueldelatorr69-stack.github.io/below-zero/img/share.jpg">
+<meta property="og:description" content="Free co-op horror for up to five players on Windows. Your shift is overdue.">
+<meta name="theme-color" content="#10191a">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top">BELOW ZERO</a>
+  <nav aria-label="Main"><a href="#chapters">Chapters</a><a href="#worker">The Worker</a><a href="#crew">Play together</a><a href="#questions">Questions</a></nav>
+  <a class="btn small" href="#download">Download</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <img class="scene" src="img/hero-scene.webp" alt="" fetchpriority="high">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="pitch">
+      <h1><img src="img/sign.webp" width="1158" height="363" alt="BELOW ZERO"></h1>
+      <p class="tag">Your shift is overdue.</p>
+      <p class="lead">Station 09 has been empty for eighteen years. You and up to four friends go down to bring back what is still worth money. Something down there never stopped working.</p>
+      <div class="get">
+        <a class="btn" data-download href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M12 3v12M6.5 10 12 15.500 17.500 10M4 20.500h16"/></svg>Download for Windows</a>
+        <span>Free<br><span data-size>Windows 10 or 11, 64-bit</span></span>
+      </div>
+    </div>
+    <div class="art"><img src="img/hero-art.webp" width="854" height="1221" alt="A bird in a yellow miner's suit leaps away from the Worker, a tall figure with red gloves and a mouth full of needle teeth"></div>
+  </div>
+</section>
+
+<section id="chapters"><div class="wrap">
+  <div class="head"><h2>Five chapters, one lift, always down</h2><p>Every floor has its own jobs, its own dangers and its own piece of what happened in 2008. Pick a floor.</p></div>
+  <div class="lift">
+    <div class="floors" role="tablist" aria-label="Chapters"></div>
+    <div class="view" role="tabpanel" id="floor" aria-live="polite">
+      <img id="floor-pic" src="img/ch1.webp" width="1600" height="900" alt="">
+      <div class="slip"><small><span>WORK ORDER</span><span id="floor-level">Reception</span></small><h3 id="floor-name">The Contract</h3><ul id="floor-jobs"><li>Clock in at the reception desk</li><li>Fit fuses in the electrical panel</li><li>Find the employee records</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="worker"><div class="wrap">
+  <div class="pic"><img src="img/worker.webp" width="1342" height="1695" loading="lazy" alt="The Worker, head twisted sideways, jaw open"></div>
+  <div class="txt">
+    <h2>He still thinks he works here</h2>
+    <p>The Worker walks his rounds, stands in rooms with no power, and opens doors. He was an employee once. Far away he only stands and stares. Look back for a moment and he is gone, or he is coming.</p>
+    <dl>
+      <div><dt>What he hears</dt><dd>Running, thrown objects, tapes, and your real voice in voice chat.</dd></div>
+      <div><dt>What stops him</dt><dd>Two flashlights held on him, or one if you are alone. He gets used to it, so it takes longer every time.</dd></div>
+      <div><dt>What he repeats</dt><dd>Short pieces of what your crew just said, so be careful who you follow. He only does it if everyone in the crew allows it, and nothing is saved.</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section id="crew"><div class="wrap">
+  <div>
+    <h2>Bring friends. Up to five of you.</h2>
+    <p class="lead">One of you starts a shift and gets a crew code. Everyone else types it in and lands in the same van.</p>
+    <div class="code" aria-label="Example crew code"><b>K</b><b>V</b><b>7</b><b>Q</b><b>M</b></div>
+    <p>An example. Yours is on screen when the shift starts and in the pause menu.</p>
+    <div class="facts">
+      <div><h3>Talk to each other</h3><p>Voice chat is built in, and your miner's beak moves when you speak.</p></div>
+      <div><h3>Pick each other up</h3><p>Knocked down? A teammate has 45 seconds to reach you, and less each time after that.</p></div>
+      <div><h3>Carry it out</h3><p>Anything with a price pays out once it is in the lift. Heavy things move faster with two.</p></div>
+      <div><h3>Choose how it ends</h3><p>Three endings, decided by what you found and what you do with it.</p></div>
+    </div>
+  </div>
+  <div class="pic"><img src="img/miner.webp" width="694" height="949" loading="lazy" alt="A miner in a yellow suit and hard hat, arms in the air"></div>
+</div></section>
+
+<section id="rules"><div class="wrap">
+  <div><h2>Every shift has its own rules</h2><p>Each shift, management picks one of eleven house rules and hands you a side job for extra money. Some of the rules are even fair.</p></div>
+  <ul>
+    <li><b>Quiet hours</b>He hears twice as well. Everything you recover pays half as much again.</li>
+    <li><b>Light duty</b>You weigh less today. Please mind the ceiling.</li>
+    <li><b>Brownout</b>The lights leave without warning.</li>
+    <li><b>Payday</b>Equipment is worth double. The Worker has not been paid since 2008, and he knows.</li>
+    <li><b>Open door policy</b>The doors have been given permission to decide for themselves.</li>
+    <li><b>Staff reduction</b>You may notice that you have been reduced.</li>
+  </ul>
+</div></section>
+
+<section class="shots" aria-label="Pictures from the game"></section>
+
+<section id="download"><div class="wrap">
+  <div>
+    <h2>Clock in</h2>
+    <ol>
+      <li><h3>Download and unzip</h3><p>Right-click the file, choose Extract All, and open the new folder. Don't start the game from inside the zip.</p></li>
+      <li><h3>Open BELOW_ZERO.exe</h3><p>Windows may say it doesn't recognise the app, because this is a small game without a paid certificate. If you downloaded it from this page, choose More info, then Run anyway.</p></li>
+      <li><h3>Playing with friends? Start Steam first</h3><p>Everyone needs Steam running to join over the internet. It will show the game as Spacewar. On the same home network you can play without it.</p></li>
+      <li><h3>Share your crew code</h3><p>Start a new shift and send the five characters to your friends. They choose Join friends with a code.</p></li>
+    </ol>
+  </div>
+  <div class="sheet">
+    <h3>BELOW ZERO for Windows</h3>
+    <a class="btn" data-download href="#download">Download</a>
+    <table>
+      <tr><th>Version</th><td data-version></td></tr>
+      <tr><th>Size</th><td data-sizes></td></tr>
+      <tr><th>System</th><td>Windows 10 or 11, 64-bit, and a graphics card with DirectX 12</td></tr>
+      <tr><th>Tested on</th><td>Intel i5-14400F, GeForce RTX 4060 Ti, 16 GB of memory. Weaker PCs have not been tested yet.</td></tr>
+      <tr><th>Good to know</th><td>Horror with blood, sudden scares and flashing lights.</td></tr>
+      <tr><th>Checksum</th><td><code data-hash></code></td></tr>
+    </table>
+  </div>
+</div></section>
+
+<section id="questions"><div class="wrap">
+  <h2>Questions</h2>
+  <div>
+    <details open><summary>Is it really free?</summary><p>Yes. No account, no ads and nothing to buy.</p></details>
+    <details><summary>Can I play alone?</summary><p>Yes. All five chapters can be finished by one player, and once per chapter you can drag yourself back up when you are knocked down.</p></details>
+    <details><summary>My friend's code doesn't work</summary><p>Check that you both have Steam running before you start the game, and that you both downloaded the same version. The host has to stay in the game: the code stops working when they go back to the main menu.</p></details>
+    <details><summary>Does the game record my voice?</summary><p>No. The Worker can repeat short pieces of voice chat during a round. They are kept in memory only and never saved. Turn it off under Settings, and it is off for the whole crew.</p></details>
+    <details><summary>Is there a Mac, phone or console version?</summary><p>No, only Windows.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="brand" href="#top">BELOW ZERO</a>
+  <div>
+    <p>Made with Unreal Engine. Unreal is a trademark or registered trademark of Epic Games, Inc. in the United States and elsewhere.</p>
+    <p>Motion capture data from mocap.cs.cmu.edu, created with funding from NSF EIA-0196217, and by Epic Games. Surfaces from ambientCG and Poly Haven. Station voices made with Kokoro and Chatterbox.</p>
+  </div>
+</div></footer>
+<dialog id="big"><img alt=""><button class="btn small">Close</button></dialog>
+<script src="release.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
