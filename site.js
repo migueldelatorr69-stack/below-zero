@@ -1,13 +1,6 @@
 {
 const $ = (s, r = document) => r.querySelector(s), all = (s, r = document) => [...r.querySelectorAll(s)];
 
-// download details, from release.js
-all('[data-download]').forEach(a => { if (RELEASE.url) { a.href = RELEASE.url; } else if (a.closest('.sheet')) { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.textContent = 'Coming soon'; } });
-$('[data-size]').textContent = RELEASE.zip ? `${RELEASE.zip}, Windows 10 or 11` : 'Windows 10 or 11, 64-bit';
-$('[data-version]').textContent = RELEASE.version || 'Not out yet';
-$('[data-sizes]').textContent = RELEASE.zip ? `${RELEASE.zip} to download, ${RELEASE.unpacked} on disk` : 'Not known yet';
-$('[data-hash]').textContent = RELEASE.sha256 ? `SHA-256 ${RELEASE.sha256}` : 'Not known yet';
-
 // the lift
 const floors = [
   { level: 'Reception', name: 'The Contract', alt: 'A long office corridor with wood panelling and a wet, shining floor', jobs: ['Clock in at the reception desk', 'Fit fuses in the electrical panel', 'Find the employee records'] },
